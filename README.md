@@ -1,39 +1,52 @@
-<div align="center">
+## 💫 Hi 👋, I'm **Satyam Anand**
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0f1a,100:1a1a2e&height=200&section=header&text=Satyam%20Anand&fontColor=e6e6f0&fontSize=48&fontAlignY=38&desc=React%20Developer%20%7C%20Aspiring%20QA%20Engineer&descAlignY=58&descSize=16" width="100%"/>
+📧 Email me at [your-email@example.com](mailto:your-email@example.com) for collaboration, projects, or anything else 😄
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=18&pause=1000&color=7AA2F7&center=true&vCenter=true&width=600&lines=React+Developer+%7C+UI+Builder;Aspiring+QA+Engineer;Shipping+Interactive+Web+Experiences;DSA+%C2%B7+Testing+%C2%B7+Clean+Code" />
+- 🔭 *I'm Open To Work* — internships and entry-level roles in Front-End / QA
+- 🌱 *I'm currently learning:* Data Structures & Algorithms and Software Testing
+- 🎯 *Focus:* React, clean interactive UIs, and production-level projects
+- 💬 *Also known as:* `Codename-satyam`
+- ⚡ *Fun fact:* I build things first and write the test cases after... working on fixing that 🐛
 
-<br/>
+## 🛠️ Currently Building
 
-<a href="https://os-portfolio-inky.vercel.app/" target="_blank">
-  <img src="https://img.shields.io/badge/Portfolio-1a1a2e?style=for-the-badge&logo=vercel&logoColor=7AA2F7" />
-</a>
-<a href="https://www.linkedin.com/in/satyam-anand33/" target="_blank">
-  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-</a>
-<a href="https://github.com/Codename-satyam" target="_blank">
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-</a>
+- 🛒 **QuickPick** — Grocery E-commerce Platform
+- 🎌 **Anibuy** — Anime Merchandise Store
+- 📄 **Resume Builder** — Dynamic CV Generator
+- 🧠 **Quiz App** — Interactive Learning System
 
-</div>
+## 💻 Tech Stack:
 
----
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![SCSS](https://img.shields.io/badge/SCSS-CC6699?style=for-the-badge&logo=sass&logoColor=white)
+![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
 
-### 🚀 About Me
+## 🌐 Socials:
 
-```text
-┌──────────────────────────────────────────────────────────┐
-│  $ whoami                                                │
-│  > satyam_anand (aka Codename-satyam)                    │
-│                                                          │
-│  $ cat role.txt                                          │
-│  > Frontend Developer (React) + Aspiring QA Engineer     │
-│                                                          │
-│  $ cat focus.txt                                         │
-│  > DSA · Software Testing · Production-ready Web Apps    │
-│                                                          │
-│  $ echo $GOAL                                            │
-│  > Write clean code, break things before users do,       │
-│    and build reliable, interactive software.             │
-└──────────────────────────────────────────────────────────┘
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/satyam-anand33/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://os-portfolio-inky.vercel.app/)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:your-email@example.com)
+
+## 🏆 GitHub Trophies
+
+[![trophies](https://github-profile-trophy.vercel.app/?username=Codename-satyam&theme=onedark&no-frame=true&no-bg=false&margin-w=8&column=7)](https://github.com/ryo-ma/github-profile-trophy)
+
+## 📊 GitHub Stats:
+
+<p>
+  <img src="https://github-readme-stats.vercel.app/api?username=Codename-satyam&show_icons=true&theme=chartreuse-dark&hide_border=true&count_private=true&cache_seconds=86400" height="165" alt="GitHub stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Codename-satyam&layout=compact&theme=chartreuse-dark&hide_border=true" height="165" alt="Top languages" />
+</p>
+
+## 📈 Activity Graph
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Codename-satyam&theme=react-dark&hide_border=true" width="100%" alt="Contribution activity graph" />
