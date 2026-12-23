@@ -1,6 +1,6 @@
 ## 💫 Hi 👋, I'm **Satyam Anand**
 
-📧 Email me at [your-email@example.com](mailto:your-email@example.com) for collaboration, projects, or anything else 😄
+📧 Email me at satyamanand643@gmail.com(mailto:your-satyamnanad643@gmail.com) for collaboration, projects, or anything else 😄
 
 - 🔭 *I'm Open To Work* — internships and entry-level roles in Front-End / QA
 - 🌱 *I'm currently learning:* Data Structures & Algorithms and Software Testing
